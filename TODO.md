@@ -1,0 +1,1 @@
+# Fix Numpy DLL Block Task TODO\n\n1. [x] Previous steps complete\n2. [x] Update requirements.txt with pinned versions (requirements_pinned.txt created)\n3. [ ] Delete .venv and recreate\n4. [ ] Reinstall deps\n5. [ ] Test streamlit_app.py\n6. [ ] Mark complete\n
